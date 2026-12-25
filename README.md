@@ -2,7 +2,7 @@
 
 A fast anime-style browser game where Sora kicks a football and suddenly rockets into the sky with her twin-thruster jetpack.
 
-**Play:** `http://itsarjun12.github.io/Sora-kick/`
+**Play:** http://itsarjun12.github.io/Sora-kick/
 
 ## How to Play
 
